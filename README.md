@@ -1,13 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=100&section=header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1f2e,100:0d1117&height=200&section=header&text=sarvagya%20mishra&fontSize=52&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Builder&descSize=16&descAlignY=75&descAlign=50" width="100%"/>
 </div>
 
-<br/>
-
 <div align="center">
-  <h1>sarvagya mishra</h1>
-  <p><code>AI Engineer · Full Stack Developer · Builder</code></p>
-  <p>building at the intersection of AI and real-world impact — Lucknow, IN 🇮🇳</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&multiline=true&repeat=true&width=500&height=50&lines=building+at+the+intersection+of+AI+and+real-world+impact;turning+ideas+%E2%86%92+experiments+%E2%86%92+products" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -27,6 +23,7 @@
 
 ```ts
 const sarvagya = {
+  location : "Lucknow, India 🇮🇳",
   focus    : ["AI Engineering", "Full Stack", "RAG Systems"],
   learning : ["LLMs", "Agentic AI", "Distributed Systems"],
   building : "systems that are actually useful",
@@ -139,12 +136,20 @@ const sarvagya = {
 <br/>
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarvagya-tech&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&radius=6" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sarvagya-tech&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&hide_title=true" height="150"/>
   &nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvagya-tech&layout=compact&theme=github_dark&hide_border=true&langs_count=6&hide_title=true" height="150"/>
 </div>
 
 <br/>
+
+---
 
 <div align="center">
   <sub><i>"Small steps every day lead to massive results over time."</i></sub>
