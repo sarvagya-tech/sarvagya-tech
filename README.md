@@ -87,13 +87,13 @@ const sarvagya = {
 
 #### `activity`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sarvagya-tech&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=true&area_color=161b22&hide_border=false&border_color=30363d&radius=6&custom_title=" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sarvagya-tech&theme=github_dark" width="100%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=sarvagya-tech&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&count_private=true&include_all_commits=true&rank_icon=github" height="150"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=sarvagya-tech&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&count_private=true&include_all_commits=true&rank_icon=github" height="150"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvagya-tech&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=8b949e&langs_count=6" height="150"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sarvagya-tech&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=8b949e&langs_count=6" height="150"/>
 
 </div>
 
