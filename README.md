@@ -11,7 +11,6 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=f0f6fc)](https://www.linkedin.com/in/sarvagya-mishra-aa7a9325b)&ensp;
-[![X](https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=f0f6fc)](https://x.com/mishrasarvagya7)&ensp;
 [![Gmail](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f0f6fc)](mailto:sarvagyalive@gmail.com)
 
 </div>
